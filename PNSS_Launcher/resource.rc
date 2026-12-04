@@ -1,0 +1,26 @@
+#pragma code_page(65001)
+#include <winver.h>
+1 24 "app.manifest"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION     1,6,1,0
+PRODUCTVERSION  1,6,1,0
+FILEOS          VOS_NT_WINDOWS32
+FILETYPE        VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040404B0"
+    BEGIN
+      VALUE "FileDescription",  "啟動 PNSS 自動勾選 PNSS Auto-Select Launcher"
+      VALUE "FileVersion",      "1.6.1.0"
+      VALUE "ProductName",      "PNSS 自動勾選工具 PNSS Auto-Select"
+      VALUE "ProductVersion",   "1.6.1"
+      VALUE "OriginalFilename", "啟動 PNSS 自動勾選.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0404, 1200
+  END
+END
